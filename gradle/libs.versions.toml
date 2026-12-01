@@ -1,7 +1,7 @@
 [versions]
 axion-release = "1.21.5"
 checker-qual = "4.4.0"
-datafaker = "2.7.0"
+datafaker = "3.0.0"
 derby = "10.17.1.0"
 dokka = "2.3.0"
 errorprone = "2.53.0"
